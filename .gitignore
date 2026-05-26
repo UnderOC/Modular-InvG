@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+BranchStructureTransforms/
+pipeline_outputs/
+pipeline_stage_timing_report.json
+
+stingx_toolchain/build/
+stingx_toolchain/build-docker/
+
+.DS_Store
